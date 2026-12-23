@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill manager",
+    "description": "Manage user-level agent skills from the Plugins page: browse, add, import, delete, enable, and disable."
+  }
+}
